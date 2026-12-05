@@ -1,19 +1,7 @@
 {
-  "generatedAt": "2026-12-04T02:01:21.760Z",
+  "generatedAt": "2026-12-05T09:08:55.108Z",
   "complete": true,
   "items": [
-    {
-      "id": "workable:devsinc-17:92E81236AE",
-      "companyName": "Devsinc",
-      "companyCity": "Lahore",
-      "title": "Associate Software Engineer",
-      "location": "Lahore · Pakistan",
-      "url": "https://apply.workable.com/j/92E81236AE/apply",
-      "postedAt": "2026-12-02",
-      "firstSeen": "2026-12-02T22:46:39.581Z",
-      "description": "We are currently looking for Associate Software Engineers to join our team at Devsinc .\n Core Responsibilities \n - Develop, test, and maintain software applications under the guidance of senior engineers.\n- Write clean, efficient, and well-documented code following coding standards.\n- Participate in software design, development, debugging, and code reviews.\n- Troubleshoot and resolve software defects and performance issues.\n- Collaborate with cross-functional teams to understand project requirements and deliver solutions.\n- Assist in implementing new features and enhancing existing applications.\n- Create and maintain technical documentation, including design specifications and user guides.\n- Perform unit testing and support integration and system testing activities.\n- Stay updated with emerging technologies, frameworks, and industry best practices.\n- Ensure timely completion of assigned tasks while maintaining code quality and project standards.\n Qualification \n BSCS\n Requirements \n - Proficiency in at least one programming language (e.g., Java, Python, C#, JavaScript, or C++).\n- Understanding of Object-Oriented Programming (OOP) concepts.\n- Knowledge of data structures and algorithms.\n- Familiarity with databases (SQL/NoSQL) and basic database management.\n- Experience with version control systems such as Git.\n- Understanding of software development life cycle (SDLC) and Agile methodologies.\n- Basic knowledge of REST APIs and web technologies.\n- Strong debugging and problem-solving skills.\n- Good communication and collaboration abilities.\n- Willingness to learn new technologies and adapt to changing project requirements.",
-      "source": "Workable"
-    },
     {
       "id": "workable:devsinc-17:FB6819D66A",
       "companyName": "Devsinc",
@@ -24,6 +12,18 @@
       "postedAt": "2026-10-22",
       "firstSeen": "2026-11-30T09:54:53.117Z",
       "description": "Devsinc is looking for motivated AI/ML Associates to join our team and contribute to the development of innovative Artificial Intelligence and Machine Learning solutions. This role offers an opportunity to work on real-world projects, enhance technical expertise, and grow in a collaborative, technology-driven environment.\n Requirements \n Develop, train, test, and optimize machine learning models for real-world applications.\nAssist in designing and implementing AI-powered solutions using machine learning and deep learning techniques.\nCollect, clean, preprocess, and analyze structured and unstructured datasets.\nWork with libraries such as NumPy, Pandas, Scikit-learn, TensorFlow, or PyTorch.\nExplore and implement Generative AI solutions using Large Language Models (LLMs), APIs, and prompt engineering.\nEvaluate model performance using appropriate metrics and improve accuracy and efficiency.\nCollaborate with software engineers and cross-functional teams to integrate AI/ML models into applications.\nMaintain technical documentation and follow best practices for code quality, testing, and version control.\nStay updated with emerging AI/ML technologies, tools, and industry trends.\n Qualification: \n Bachelor's degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, or a related field.\n6 months to 1 year of practical experience in AI/ML development through professional work, internships, or relevant projects.\nStrong programming fundamentals and a basic understanding of machine learning concepts.\nA portfolio of relevant projects or practical implementations is a plus.\n Required Skills: \n Proficiency in Python programming.\nWorking knowledge of NumPy, Pandas, and Scikit-learn.\nUnderstanding of supervised and unsupervised learning algorithms.\nBasic knowledge of deep learning concepts and frameworks such as TensorFlow or PyTorch.\nFamiliarity with data preprocessing, feature engineering, and model evaluation techniques.\nBasic understanding of REST APIs, Git, and model deployment.\nFamiliarity with Generative AI, LLMs, and prompt engineering is an advantage.\nStrong analytical, problem-solving, and communication skills.",
+      "source": "Workable"
+    },
+    {
+      "id": "workable:devsinc-17:92E81236AE",
+      "companyName": "Devsinc",
+      "companyCity": "Lahore",
+      "title": "Associate Software Engineer - Data + AI",
+      "location": "Lahore · Pakistan",
+      "url": "https://apply.workable.com/j/92E81236AE/apply",
+      "postedAt": "2026-12-02",
+      "firstSeen": "2026-12-02T22:46:39.581Z",
+      "description": "We are currently looking for Associate Software Engineers (Data + AI) to join our team at Devsinc .\n Core Responsibilities \n - Develop, test, and maintain software applications under the guidance of senior engineers.\n- Write clean, efficient, and well-documented code following coding standards.\n- Participate in software design, development, debugging, and code reviews.\n- Troubleshoot and resolve software defects and performance issues.\n- Collaborate with cross-functional teams to understand project requirements and deliver solutions.\n- Assist in implementing new features and enhancing existing applications.\n- Create and maintain technical documentation, including design specifications and user guides.\n- Perform unit testing and support integration and system testing activities.\n- Stay updated with emerging technologies, frameworks, and industry best practices.\n- Ensure timely completion of assigned tasks while maintaining code quality and project standards.\n Qualification \n BSCS\n Requirements \n - Proficiency in at least one programming language (e.g., Java, Python, C#, JavaScript, or C++).\n- Understanding of Object-Oriented Programming (OOP) concepts.\n- Knowledge of data structures and algorithms.\n- Familiarity with databases (SQL/NoSQL) and basic database management.\n- Experience with version control systems such as Git.\n- Understanding of software development life cycle (SDLC) and Agile methodologies.\n- Basic knowledge of REST APIs and web technologies.\n- Strong debugging and problem-solving skills.\n- Good communication and collaboration abilities.\n- Willingness to learn new technologies and adapt to changing project requirements.",
       "source": "Workable"
     },
     {
