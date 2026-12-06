@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:08:55.108Z",
+  "generatedAt": "2026-12-06T08:55:19.754Z",
   "complete": true,
   "companies": [
     {
@@ -17,7 +17,7 @@
         "Cloud & DevOps"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -34,7 +34,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -53,7 +53,7 @@
         "Internship/MTO"
       ],
       "imageAd": true,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -70,7 +70,7 @@
       "pageChangedAt": "2026-12-02T22:46:39.581Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -83,8 +83,8 @@
       "source": "careers_page",
       "openings": 0,
       "emails": [],
-      "pageHash": "978fbc5b91f0a534",
-      "pageChangedAt": "2026-12-02T22:46:39.581Z",
+      "pageHash": "8cff941508ed2338",
+      "pageChangedAt": "2026-12-06T08:55:19.754Z",
       "possibleRoles": [
         "Software Product Engineer",
         "Microsoft Power Automate / RPA Developer",
@@ -93,7 +93,7 @@
         "Trainee Functional Consultant – Dynamics"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -110,7 +110,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": "Workable board \"devsinc-17\""
     },
@@ -123,16 +123,13 @@
       "source": "careers_page",
       "openings": 0,
       "emails": [],
-      "pageHash": "5866d4ba3e4306a9",
-      "pageChangedAt": "2026-12-05T09:08:55.108Z",
-      "possibleRoles": [
-        "Presales Consultant, Finance & Accounting",
-        "Data Architect"
-      ],
+      "pageHash": "e3b0c44298fc1c14",
+      "pageChangedAt": "2026-12-06T08:55:19.754Z",
+      "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
-      "note": null
+      "note": "This page may load its jobs with JavaScript; open it to check."
     },
     {
       "name": "Confiz",
@@ -147,7 +144,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -167,7 +164,7 @@
         "Senior Data Architect"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -188,7 +185,7 @@
         "Staff Data Engineer"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -205,7 +202,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -222,7 +219,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -243,7 +240,7 @@
         "Data Engineer II"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -262,7 +259,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": true,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -282,7 +279,7 @@
         "Cloud & DevOps"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -306,7 +303,7 @@
         "Associate Vice President"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -323,7 +320,7 @@
       "pageChangedAt": "2026-12-02T22:46:39.581Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -346,7 +343,7 @@
         "UI/UX Designer"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -363,7 +360,7 @@
       "pageChangedAt": "2026-11-07T07:14:12.491Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -386,7 +383,7 @@
         "Data Engineer"
       ],
       "imageAd": true,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -403,8 +400,8 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
-      "failures": 33,
+      "lastChecked": "2026-12-06T08:55:19.754Z",
+      "failures": 34,
       "note": "Couldn't reach the site (403)"
     },
     {
@@ -420,7 +417,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -437,7 +434,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -454,7 +451,7 @@
       "pageChangedAt": "2026-12-05T09:08:55.108Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -471,7 +468,7 @@
       "pageChangedAt": "2026-11-26T09:34:45.165Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -488,7 +485,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": "Greenhouse board \"gomotive\""
     },
@@ -505,7 +502,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -525,7 +522,7 @@
         "Bazaar Internship Program 2024"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -542,7 +539,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": "This page may load its jobs with JavaScript; open it to check."
     },
@@ -559,8 +556,8 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
-      "failures": 33,
+      "lastChecked": "2026-12-06T08:55:19.754Z",
+      "failures": 34,
       "note": "Greenhouse board \"sadapay\": feed 404"
     },
     {
@@ -576,7 +573,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": "Lever board \"educative\""
     },
@@ -593,7 +590,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -612,7 +609,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -634,7 +631,7 @@
         "Outreach & PR Specialist Marketing"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -651,7 +648,7 @@
       "pageChangedAt": "2026-11-20T08:36:41.357Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -670,7 +667,7 @@
         "DevOps"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -687,7 +684,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -704,7 +701,7 @@
       "pageChangedAt": "2026-11-18T08:35:33.315Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -721,7 +718,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": "This page may load its jobs with JavaScript; open it to check."
     },
@@ -741,7 +738,7 @@
         "Information Security Engineer"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -758,7 +755,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -775,7 +772,7 @@
       "pageChangedAt": "2026-11-14T07:38:00.023Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
+      "lastChecked": "2026-12-06T08:55:19.754Z",
       "failures": 0,
       "note": null
     },
@@ -792,8 +789,8 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-05T09:08:55.108Z",
-      "failures": 29,
+      "lastChecked": "2026-12-06T08:55:19.754Z",
+      "failures": 30,
       "note": "Couldn't reach the site (403)"
     }
   ]
