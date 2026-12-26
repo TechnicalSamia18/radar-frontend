@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:42:08.661Z",
+  "generatedAt": "2026-12-26T07:19:24.663Z",
   "complete": true,
   "companies": [
     {
@@ -17,7 +17,7 @@
         "Cloud & DevOps"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -34,7 +34,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -53,7 +53,7 @@
         "Internship/MTO"
       ],
       "imageAd": true,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -70,7 +70,7 @@
       "pageChangedAt": "2026-12-25T07:42:08.661Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -90,7 +90,7 @@
         "Trainee Functional Consultant – Dynamics"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -107,7 +107,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": "Workable board \"devsinc-17\""
     },
@@ -124,7 +124,7 @@
       "pageChangedAt": "2026-12-11T16:27:41.713Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -141,7 +141,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -161,7 +161,7 @@
         "Network & System Support Engineer"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -184,7 +184,7 @@
         "Senior Cloud Operations Engineer"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -192,18 +192,18 @@
       "name": "Techlogix",
       "city": "Lahore",
       "website": "https://www.techlogix.com",
-      "careersUrl": "https://www.techlogix.com/careers/",
+      "careersUrl": "https://www.techlogix.com/careers",
       "platform": null,
       "source": "careers_page",
       "openings": 0,
       "emails": [],
-      "pageHash": "8b5056c5b706e9de",
-      "pageChangedAt": "2026-12-24T07:28:13.956Z",
+      "pageHash": "f0d048c74cdf66b9",
+      "pageChangedAt": "2026-12-26T07:19:24.663Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
-      "note": null
+      "note": "This page may load its jobs with JavaScript; open it to check."
     },
     {
       "name": "i2c",
@@ -218,8 +218,8 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
-      "failures": 15,
+      "lastChecked": "2026-12-26T07:19:24.663Z",
+      "failures": 16,
       "note": "Couldn't reach the site (403)"
     },
     {
@@ -238,7 +238,7 @@
         "Data Scientist II"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -257,7 +257,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": true,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -277,7 +277,7 @@
         "Cloud & DevOps"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -301,7 +301,7 @@
         "Associate Vice President"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -318,7 +318,7 @@
       "pageChangedAt": "2026-12-02T22:46:39.581Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -340,7 +340,7 @@
         "UI/UX Designer"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -357,7 +357,7 @@
       "pageChangedAt": "2026-11-07T07:14:12.491Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -367,7 +367,7 @@
       "website": "https://www.arpatech.com",
       "careersUrl": "https://www.arpatech.com/careers/",
       "platform": null,
-      "source": "unreachable",
+      "source": "careers_page",
       "openings": 0,
       "emails": [
         "careers@arpatech.com"
@@ -379,10 +379,10 @@
         "AI Engineer (Copilot)",
         "Data Engineer"
       ],
-      "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
-      "failures": 1,
-      "note": "Couldn't reach the site (timeout)"
+      "imageAd": true,
+      "lastChecked": "2026-12-26T07:19:24.663Z",
+      "failures": 0,
+      "note": null
     },
     {
       "name": "Tintash",
@@ -397,8 +397,8 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
-      "failures": 53,
+      "lastChecked": "2026-12-26T07:19:24.663Z",
+      "failures": 54,
       "note": "Couldn't reach the site (403)"
     },
     {
@@ -414,7 +414,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -431,7 +431,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -448,7 +448,7 @@
       "pageChangedAt": "2026-12-05T09:08:55.108Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -465,7 +465,7 @@
       "pageChangedAt": "2026-11-26T09:34:45.165Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -482,7 +482,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": "Greenhouse board \"gomotive\""
     },
@@ -499,8 +499,8 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
-      "failures": 10,
+      "lastChecked": "2026-12-26T07:19:24.663Z",
+      "failures": 11,
       "note": "Couldn't reach the site (403)"
     },
     {
@@ -516,7 +516,7 @@
       "pageChangedAt": "2026-12-16T12:27:59.562Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -533,7 +533,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": "This page may load its jobs with JavaScript; open it to check."
     },
@@ -550,8 +550,8 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
-      "failures": 53,
+      "lastChecked": "2026-12-26T07:19:24.663Z",
+      "failures": 54,
       "note": "Greenhouse board \"sadapay\": feed 404"
     },
     {
@@ -567,7 +567,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": "Lever board \"educative\""
     },
@@ -584,7 +584,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -603,7 +603,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -613,7 +613,7 @@
       "website": "https://www.netixsol.com",
       "careersUrl": "https://www.netixsol.com/careers",
       "platform": null,
-      "source": "careers_page",
+      "source": "unreachable",
       "openings": 0,
       "emails": [
         "careers@netixsol.com"
@@ -625,9 +625,9 @@
         "Outreach & PR Specialist Marketing"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
-      "failures": 0,
-      "note": null
+      "lastChecked": "2026-12-26T07:19:24.663Z",
+      "failures": 1,
+      "note": "Couldn't reach the site (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "name": "Kualitatem",
@@ -642,7 +642,7 @@
       "pageChangedAt": "2026-11-20T08:36:41.357Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -661,7 +661,7 @@
         "DevOps"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -678,7 +678,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -688,16 +688,16 @@
       "website": "https://www.abacus-global.com",
       "careersUrl": "https://abacus-global.com/careers/",
       "platform": null,
-      "source": "careers_page",
+      "source": "unreachable",
       "openings": 0,
       "emails": [],
       "pageHash": "a3680ea525881106",
       "pageChangedAt": "2026-11-18T08:35:33.315Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
-      "failures": 0,
-      "note": null
+      "lastChecked": "2026-12-26T07:19:24.663Z",
+      "failures": 1,
+      "note": "Couldn't reach the site (UND_ERR_CONNECT_TIMEOUT)"
     },
     {
       "name": "Teresol",
@@ -712,7 +712,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": "This page may load its jobs with JavaScript; open it to check."
     },
@@ -732,7 +732,7 @@
         "Information Security Engineer"
       ],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -749,7 +749,7 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -766,7 +766,7 @@
       "pageChangedAt": "2026-12-22T07:35:40.269Z",
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
+      "lastChecked": "2026-12-26T07:19:24.663Z",
       "failures": 0,
       "note": null
     },
@@ -783,8 +783,8 @@
       "pageChangedAt": null,
       "possibleRoles": [],
       "imageAd": false,
-      "lastChecked": "2026-12-25T07:42:08.661Z",
-      "failures": 49,
+      "lastChecked": "2026-12-26T07:19:24.663Z",
+      "failures": 50,
       "note": "Couldn't reach the site (403)"
     }
   ]
